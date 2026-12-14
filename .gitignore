@@ -1,0 +1,11 @@
+# server
+target/
+.idea/
+*.iml
+server/data/
+# client
+node_modules/
+dist/
+# misc
+Thumbs.db
+.env
